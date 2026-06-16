@@ -3,105 +3,67 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name | Portfolio</title>
-
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0f172a;
-      color: #e5e7eb;
-      line-height: 1.6;
-    }
-
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 60px 24px;
-    }
-
-    h1 {
-      font-size: 48px;
-      margin-bottom: 10px;
-    }
-
-    h2 {
-      margin-top: 50px;
-      color: #93c5fd;
-    }
-
-    p {
-      font-size: 18px;
-      color: #cbd5e1;
-    }
-
-    .button {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 12px 20px;
-      background: #2563eb;
-      color: white;
-      text-decoration: none;
-      border-radius: 8px;
-    }
-
-    .card {
-      background: #1e293b;
-      padding: 24px;
-      border-radius: 12px;
-      margin-top: 20px;
-    }
-
-    footer {
-      margin-top: 60px;
-      color: #94a3b8;
-      font-size: 14px;
-    }
-  </style>
+  <title>Liang | Portfolio</title>
+  <link rel="stylesheet" href="static/styles.css" />
 </head>
-
 <body>
-  <main class="container">
-    <h1>Hi, I'm Your Name</h1>
-    <p>
-      I'm learning software development, AI, and LLM-powered applications.
-      This is my personal portfolio where I’ll share my projects and progress.
-    </p>
-
-    <a class="button" href="mailto:you@example.com">Contact Me</a>
-
-    <h2>About Me</h2>
-    <p>
-      I’m interested in building useful tools with code, especially projects
-      involving automation, resumes, AI assistants, and data.
-    </p>
-
-    <h2>Projects</h2>
-
-    <div class="card">
-      <h3>Resume Tailoring AI</h3>
-      <p>
-        A project that uses resumes and job descriptions to help generate
-        better tailored resumes and cover letters.
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">Personal Portfolio</p>
+      <h1>Hi, I'm Liang.</h1>
+      <p class="subtitle">
+        I build software projects focused on AI, automation, and practical tools.
       </p>
-    </div>
 
-    <div class="card">
-      <h3>Personal Portfolio</h3>
+      <div class="actions">
+        <a href="#projects" class="button primary">View Projects</a>
+        <a href="#contact" class="button secondary">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About</h2>
       <p>
-        This website is my first deployed personal portfolio.
+        I'm learning and building projects around software engineering, LLMs,
+        automation, and data-driven tools.
       </p>
-    </div>
+    </section>
 
-    <h2>Links</h2>
-    <p>
-      GitHub: <a href="#" style="color:#93c5fd;">Add your GitHub link</a><br />
-      LinkedIn: <a href="#" style="color:#93c5fd;">Add your LinkedIn link</a>
-    </p>
+    <section id="projects" class="section">
+      <h2>Projects</h2>
 
-    <footer>
-      © 2026 Your Name. Built with HTML and CSS.
-    </footer>
+      <div class="project-grid">
+        <article class="card">
+          <h3>Resume Tailoring AI</h3>
+          <p>
+            An LLM-powered system that helps tailor resumes to job descriptions.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Portfolio Website</h3>
+          <p>
+            My personal website built from scratch and deployed with Vercel.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Future AI Projects</h3>
+          <p>
+            A space for upcoming tools, experiments, and learning projects.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>
+        Email me at <a href="mailto:you@example.com">you@example.com</a><br />
+        GitHub: <a href="#" style="color:#93c5fd;">Add your GitHub link</a><br />
+        LinkedIn: <a href="#" style="color:#93c5fd;">Add your LinkedIn link</a>
+      </p>
+    </section>
   </main>
 </body>
 </html>
